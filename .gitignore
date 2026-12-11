@@ -1,18 +1,44 @@
+# Dependencies
 node_modules/
+npm-debug.*
+yarn-error.log*
+
+# Expo
 .expo/
+.expo-shared/
+
+# Production builds
 dist/
+web-build/
+
+# Android build outputs & local config
 android/local.properties
 android/app/build/
 android/build/
 android/.gradle/
+.gradle/
+
+# Application packages & release binaries
 *.apk
 *.aab
-npm-debug.*
+
+# Keystores and sensitive certificates (except default debug key)
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
-*.orig.*
-.DS_Store
+*.pem
+.env
+.env.*
+
+# IDE & Editor caches
 .idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+*.orig.*
